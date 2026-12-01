@@ -67,15 +67,18 @@ Fixes to the AWS and Kubernetes tooling I use day to day. Most come from one fin
 | [awslabs/cdk-eks-blueprints](https://github.com/awslabs/cdk-eks-blueprints) | [#1268](https://github.com/awslabs/cdk-eks-blueprints/pull/1268): `ec2:ValidateSecurityGroupQuotasForInterface` for the AWS Load Balancer Controller v3.7.0 (code owner LGTM) |
 | [awslabs/cdk-eks-blueprints](https://github.com/awslabs/cdk-eks-blueprints) | [#1264](https://github.com/awslabs/cdk-eks-blueprints/pull/1264): EBS and EFS CSI driver IAM policies synced with upstream, with the project's first tests for them |
 
-## GitHub stats
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SivaSaiKrishnaSuryadevara&show_icons=true&hide=stars&hide_rank=true&theme=dark&disable_animations=true">
-    <img alt="Siva's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=SivaSaiKrishnaSuryadevara&show_icons=true&hide=stars&hide_rank=true&theme=default&disable_animations=true" height="165">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SivaSaiKrishnaSuryadevara&layout=compact&theme=dark&disable_animations=true">
-  <img alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SivaSaiKrishnaSuryadevara&layout=compact&theme=default&disable_animations=true" height="165">
-</picture>
+## Reach of the fixes
+
+Downloads of releases that include my merged fixes, as of Dec 1, 2026:
+
+| Project | Fix | Releases counted | Downloads |
+| --- | --- | --- | --- |
+| [terraform-aws-iam](https://registry.terraform.io/modules/terraform-aws-modules/iam/aws) | EBS/EFS CSI permissions ([#665](https://github.com/terraform-aws-modules/terraform-aws-iam/pull/665), [#664](https://github.com/terraform-aws-modules/terraform-aws-iam/pull/664)) | v6.10.0 and later | 881,586 |
+| [terraform-aws-iam](https://registry.terraform.io/modules/terraform-aws-modules/iam/aws) | EFS CSI `TagResource` condition ([#672](https://github.com/terraform-aws-modules/terraform-aws-iam/pull/672)) | v6.11.2 and later | 432,813 |
+| [terraform-aws-eks-pod-identity](https://registry.terraform.io/modules/terraform-aws-modules/eks-pod-identity/aws) | EFS CSI permissions ([#71](https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/pull/71)) | v2.11.0 and later | 393,230 |
+| [aws-cdk-lib](https://www.npmjs.com/package/aws-cdk-lib) | EKS fixes ([#39428](https://github.com/aws/aws-cdk/pull/39428), [#39411](https://github.com/aws/aws-cdk/pull/39411), [#39410](https://github.com/aws/aws-cdk/pull/39410)) | v2.275.0 and later, npm, last 7 days | 2,049,539 |
+
+Sources: Terraform Registry and npm download APIs. Counts are downloads of the whole release (including automated CI pulls), not of a single change.
 
 ## Intellectual property
 
